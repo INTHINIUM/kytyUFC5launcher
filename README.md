@@ -16,6 +16,8 @@
 
 Choose **AMD FSR 3.1** or **NVIDIA DLSS**, remap keyboard controls, or connect two controllers for a local fight. The game is sold separately. You’ll need your own legally obtained copy.
 
+**Game version compatibility** · The launcher and emulator are currently developed and tested exclusively for UFC 5 **01.031.000** (`PPSA03541`). Support for newer game versions is planned for future updates.
+
 1. Download the **Kyty ZIP** under **Assets**. Skip the source archives and `latest.json`.
 2. Extract **both** folders into the same directory. Keep `Launcher` and `kytyemulator` side by side.
 3. Run `Launcher/KytyLauncher.exe`, select **EN**, choose your game folder and press **Play**.
@@ -33,6 +35,8 @@ With support from the [Dynasty Team Discord community](https://discord.gg/hjfYAe
 **[Скачать последнюю сборку ↗](https://github.com/INTHINIUM/kytyUFC5launcher/releases/latest)** · [История обновлений](https://github.com/INTHINIUM/kytyUFC5launcher/releases)
 
 В лаунчере можно выбрать **AMD FSR 3.1** или **NVIDIA DLSS**, переназначить клавиши и подключить два геймпада для боя вдвоём. Игра в комплект не входит. Понадобится собственная легально приобретённая копия.
+
+**Совместимость с версией игры** · Лаунчер и эмулятор пока разрабатываются и тестируются только для UFC 5 **01.031.000** (`PPSA03541`). Поддержка более новых версий игры планируется в будущих обновлениях.
 
 1. В разделе **Assets** скачайте **ZIP с названием Kyty**. Архивы исходного кода и `latest.json` не нужны.
 2. Распакуйте архив целиком. Папки `Launcher` и `kytyemulator` должны лежать рядом.
