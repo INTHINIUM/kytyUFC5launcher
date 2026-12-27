@@ -41,6 +41,8 @@ Choose **AMD FSR 3.1** or **NVIDIA DLSS**, remap keyboard controls, or connect t
 
 🔄 **Updates** · Starting with v1.2.0, Kyty checks GitHub at launch. Close the emulator and click the version button to install both components together.
 
+🎮 **Recommended starting preset (v1.2.1)** · FSR 3.1 Performance, automatic GPU, 1920×1080, Immediate, VBlank 60, unlimited FPS, shader disk cache and supported precompilation on. DLSS starts in Performance if selected. Frame generation, extra diagnostics, experimental scene scaling, fight pace correction and crowd removal are off by default. These are starting settings, not a universal optimum. Existing saved values are kept; **Reset settings** applies the new defaults.
+
 🧪 **Testing** · GTX 10 series support is experimental. For a crash or slow motion, use **Settings → System → Launch with diagnostics**. Share the resulting ZIP with your GPU model, graphics settings and the moment the issue started.
 
 🤝 With support from the [Dynasty Team Discord community](https://discord.gg/hjfYAe2GW9).
@@ -77,6 +79,8 @@ Choose **AMD FSR 3.1** or **NVIDIA DLSS**, remap keyboard controls, or connect t
 3. Запустите `Launcher/KytyLauncher.exe`, выберите **RU**, укажите папку игры и нажмите **Играть**.
 
 🔄 **Обновления** · Начиная с v1.2.0 лаунчер сам проверяет GitHub при запуске. Чтобы обновить оба компонента, закройте эмулятор и нажмите кнопку с номером версии.
+
+🎮 **Стартовый профиль (v1.2.1)** · FSR 3.1 Performance, автовыбор GPU, 1920×1080, Immediate, VBlank 60, FPS без ограничения, кэш шейдеров на диске и предварительная компиляция на поддерживаемых сборках включены. При выборе DLSS стартовый режим — Performance. Генерация кадров, подробная диагностика, экспериментальное масштабирование сцены, коррекция темпа боя и отключение зрителей по умолчанию выключены. Это стартовые настройки, а не универсальный оптимум. Сохранённые значения остаются; **Сбросить настройки** применяет новый профиль.
 
 🧪 **Тестирование** · Поддержка GTX 10xx экспериментальная. Если игра вылетает или бой идёт в замедленном темпе, выберите **Настройки → Система → Запустить игру с диагностикой**. Вместе с ZIP-отчётом укажите видеокарту, настройки графики и момент появления проблемы.
 
