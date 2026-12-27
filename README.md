@@ -24,6 +24,8 @@ Choose **AMD FSR 3.1** or **NVIDIA DLSS**, remap keyboard controls, or connect t
 
 **Testing** · GTX 10 series support is experimental. For a crash or slow motion, use **Settings → System → Launch with diagnostics**. Share the resulting ZIP with your GPU model, graphics settings and the moment the issue started.
 
+With support from the [Dynasty Team Discord community](https://discord.gg/hjfYAe2GW9).
+
 ---
 
 ## Русский
@@ -39,6 +41,8 @@ Choose **AMD FSR 3.1** or **NVIDIA DLSS**, remap keyboard controls, or connect t
 **Обновления** · Начиная с v1.2.0 лаунчер сам проверяет GitHub при запуске. Чтобы обновить оба компонента, закройте эмулятор и нажмите кнопку с номером версии.
 
 **Тестирование** · Поддержка GTX 10xx экспериментальная. Если игра вылетает или бой идёт в замедленном темпе, выберите **Настройки → Система → Запустить игру с диагностикой**. Вместе с ZIP-отчётом укажите видеокарту, настройки графики и момент появления проблемы.
+
+При поддержке [Discord-сообщества Dynasty Team](https://discord.gg/hjfYAe2GW9).
 
 ---
 
