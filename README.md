@@ -1,4 +1,4 @@
-![Kyty Launcher](assets/kyty.png)
+![Kyty Launcher](assets/kyty-octagon.png)
 
 # Kyty Launcher
 
